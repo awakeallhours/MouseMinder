@@ -1,6 +1,8 @@
 Mouse Minder
 Mouse Minder is a small Windows tool that shows a configurable flash on the screen wherever your mouse cursor is. It’s mainly for people who lose track of the cursor across multiple monitors or on large displays where the pointer can disappear into the background. The flash can appear at the cursor’s actual position or be centred on the screen, depending on what feels more natural.
 
+<img width="400" height="800" alt="Mouse Minder Screenshots" src="https://github.com/user-attachments/assets/10d0c265-b494-42a0-9425-9dd5ee63fadb" />
+
 What it does
 - Shows a flash overlay when you click.
 - Lets you customise colour, size, thickness, duration, and flash style.
@@ -12,9 +14,11 @@ What it does
 
 Download
 The latest version is available in the Releases section of this repository.
-Download MouseMinder.exe and run it — no installer needed.
+Download MouseMinder.zip, extract it anywhere, and run MouseMinder.exe.
+No installer needed.
 
 Using it
+
 Right‑click the tray icon to open the settings window.
 All changes apply instantly, and the preview shows the general behaviour of each flash mode.
 
