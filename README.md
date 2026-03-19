@@ -34,4 +34,6 @@ Why this exists
 I kept losing track of my cursor across multiple monitors, and none of the existing tools behaved the way I wanted. This is a simple utility that does exactly what I needed.
 
 License
-MIT
+All rights reserved.
+You may not copy, modify, redistribute, or sell this software without permission.
+This software is provided “as is”, without warranty of any kind.
